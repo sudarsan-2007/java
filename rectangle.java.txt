@@ -1,0 +1,17 @@
+class Rectangle {
+    int length;
+    int breadth;
+
+    public static void main(String[] args) {
+        Rectangle r = new Rectangle();
+
+        r.length = 10;
+        r.breadth = 5;
+
+        int area = r.length * r.breadth;
+
+        System.out.println("Length = " + r.length);
+        System.out.println("Breadth = " + r.breadth);
+        System.out.println("Area = " + area);
+    }
+}
